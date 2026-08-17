@@ -1,0 +1,4 @@
+interface:
+  display_name: "Maimai Candidate Sourcing"
+  short_description: "Review Maimai candidates before approved outreach"
+  default_prompt: "Use $maimai-source-candidates to search Maimai for this role, verify full profile evidence, present a shortlist with original profile links, and contact only candidates I explicitly approve."

@@ -1,0 +1,7 @@
+.DS_Store
+*.log
+*.png
+*.pdf
+*.docx
+candidate-data/
+resumes/
